@@ -1,2 +1,5 @@
 dist
+<<<<<<< HEAD
 src/builtin_scripts/**/*.js
+=======
+>>>>>>> e437933b855bc51f84efe7a693a2e995cc13a9cb
